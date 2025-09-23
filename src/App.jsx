@@ -47,6 +47,7 @@ function App() {
           {loggedIn && <Link to="/services">Services</Link>}
           {loggedIn && <Link to="/dashboard">Dashboard</Link>}
           {loggedIn && <Link to="/notifications">Notifications</Link>}
+          <div style={{ flex: 1 }} />
           {loggedIn && (
             <button onClick={handleLogout} className="btn logout-btn">
               Logout

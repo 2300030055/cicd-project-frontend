@@ -34,10 +34,11 @@ html, body, #root {
 }
 
 /* Navigation styles */
+
 .app-header nav {
   display: flex;
   align-items: center;
-  gap: 2rem; /* Add spacing between links */
+  gap: 2rem;
 }
 
 .app-header nav a,
@@ -57,7 +58,8 @@ html, body, #root {
 
 /* Move logout button even further right (25cm) */
 .app-header nav .logout-btn {
-  margin-left: 25cm;
+  margin-left: 0;
+  margin-right: 2rem;
 }
 
 .app-header nav a:hover,
